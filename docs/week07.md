@@ -7,6 +7,7 @@
     - [📝 課題を提出する（Moodle・第7回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990656)
     - 課題の本文は**このページの末尾**にあります
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003778)
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/d404033b-094f-4f4d-b82b-d8677b632b4f)（この回の内容をAIに質問できます。解説動画もあります）
 
 ---
 
