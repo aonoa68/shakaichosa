@@ -9,6 +9,11 @@
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003778)
     - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/d404033b-094f-4f4d-b82b-d8677b632b4f)（この回の内容をAIに質問できます。解説動画もあります）
 
+!!! warning "解説動画の読み間違いについて"
+    NotebookLM の解説動画のなかで、**CiNii を「シーネット」と読み間違えている**箇所があります。
+    正しくは **「サイニィ」**（CiNii Research ＝ サイニィ・リサーチ）です。
+    動画は作り直して差し替えますが、それまでは読み方に注意してください。
+
 ---
 
 ## この回の問い
@@ -27,6 +32,22 @@
 ---
 
 ## 要点
+
+### 名前の読み方
+
+この回はカタカナで読めないツール名が続けて出てくる。先に読みを確認しておく。
+
+| 表記 | 読み |
+|---|---|
+| CiNii Research | **サイニィ・リサーチ**（「シーネット」ではない） |
+| J-STAGE | ジェイ・ステージ |
+| JSTOR | ジェイストア |
+| Zotero | ゾテロ |
+| Scopus | スコーパス |
+| OPAC | オーパック |
+| ILL | アイ・エル・エル |
+
+CiNii は国立情報学研究所（NII）が **Ci**tation **I**nformation by **NII** から作った造語である。
 
 ### なぜ先行研究を調べるのか
 
