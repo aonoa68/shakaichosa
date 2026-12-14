@@ -6,6 +6,7 @@
     - 📊 [スライドを開く](slides/09.html)
     - [📝 課題を提出する（Moodle・第9回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990658)
     - 課題の本文は**このページの末尾**にあります
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/79f734fc-cae8-4d77-b074-03c5ce869ff6)（この回の内容をAIに質問できます。約7分の解説動画もあります）
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003780)
 
 ---
