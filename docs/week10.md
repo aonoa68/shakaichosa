@@ -10,6 +10,7 @@
     - [事例　方言研究では誰を調べるか](#dialect)
     - [📝 課題を提出する（Moodle・第10回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990659)
     - 課題の本文は**このページの末尾**にあります
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/fb1f7b25-8a54-4419-a517-0bff28384c75)（この回の内容をAIに質問できます。9分39秒の解説動画もあります）
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003783)
 
 !!! tip "考え方をガイドで確かめる"
