@@ -1471,7 +1471,18 @@
 </tr>
 </tbody>
 </table>
-<p><strong>どれかが優れているのではなく、何を犠牲にするかが違う。</strong> Web調査は圧倒的に安いが、無作為抽出が難しく、インターネット利用者に偏る（→ 第10回の選択バイアス）。面接は回収率が最も高いが、目の前に人がいることで<strong>社会的望ましさバイアス</strong>が入る。</p>
+<p><strong>どれかが優れているのではなく、何を犠牲にするかが違う。</strong> 上の回収率は目安であり、<strong>調査主体・テーマ・謝礼・督促の回数などで大きく変わる</strong>。「面接なら必ず高い」とは言えない。面接は比較的高い回収率を得やすい一方、目の前に人がいることで<strong>社会的望ましさバイアス</strong>が入る。</p>
+<div class="admonition note">
+<p class="admonition-title">🔴 「Web調査」は、抽出方法の話ではない（2026-12-22 追記）</p>
+<p><strong>誰を選ぶか（抽出方法）と、どうやって答えてもらうか（回答方法）は別の話である。</strong>
+「Web調査だから無作為抽出ではない」というのは誤りで、<strong>両立する。</strong></p>
+<ul>
+<li><strong>よくあるWeb調査</strong>：登録モニターから募る → 自ら登録した人に偏る（→ 第10回の選択バイアス）。偏りの原因は<strong>Webであること</strong>ではなく、<strong>モニターという集め方</strong>にある</li>
+<li><strong>無作為抽出＋Web回答</strong>：住民基本台帳などから無作為に選んだ人に郵便で依頼し、<strong>回答はWebでもできる</strong>ようにする。下で見る消費者庁の調査がこの形である</li>
+</ul>
+<p>したがって気をつけるべきは「Webかどうか」ではなく、<strong>標本をどう選んだか</strong>と、
+<strong>選ばれた人のうち誰が実際に答えたか</strong>（カバレッジと無回答）である。</p>
+</div>
 <h3 id="_5">閉じた質問と開いた質問<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>閉じた質問（封鎖型）</strong> … 選択肢から選ばせる。集計・比較が容易で、回答が標準化される</li>
@@ -1517,7 +1528,7 @@
 </table>
 <div class="admonition warning">
 <p class="admonition-title">データを集める前に確認すること</p>
-<p><strong>尺度の種類によって、後から使える分析が決まってしまう。</strong> 順序尺度として集めたものを、あとから平均値で語ることはできない。設計段階で「この質問はどの尺度か」を確かめておく。</p>
+<p><strong>尺度の種類によって、後から使える分析が決まってしまう。</strong> 順序尺度として集めたものを平均値で語るには、<strong>段階の間隔が等しい（等間隔性）という仮定を置く必要がある</strong>。その仮定は質問文そのものからは出てこない。設計段階で「この質問はどの尺度か」「平均を取るつもりなら、その仮定は妥当か」を確かめておく。</p>
 </div>
 <details class="note" open="open">
 <summary>導出：順序尺度を平均すると、比較の向きまで変わってしまう</summary>
@@ -1566,6 +1577,49 @@
 <p><strong>コードY（1, 2, 3, 4, 10）で平均を出す</strong></p>
 <div class="arithmatex">\[ \bar{x}_A = \frac{4 \times 10}{10} = 4.00, \qquad \bar{x}_B = \frac{1 \times 3 + 10 \times 7}{10} = \frac{73}{10} = 7.30 \]</div>
 <p><strong>今度はB組のほうが高い。</strong> 回答は1つも変わっていない。変えたのは、順番を保ったままの数字の割り当てだけである。それだけで「どちらが上か」という結論がひっくり返る。</p>
+<p><strong>では、平均をやめて「割合」で見るとどうなるか。</strong></p>
+<table>
+<thead>
+<tr>
+<th>集計方法</th>
+<th style="text-align: right;">A組</th>
+<th style="text-align: right;">B組</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>コードX（1,2,3,4,5）の平均</td>
+<td style="text-align: right;">4.00</td>
+<td style="text-align: right;">3.80</td>
+</tr>
+<tr>
+<td>コードY（1,2,3,4,10）の平均</td>
+<td style="text-align: right;">4.00</td>
+<td style="text-align: right;">7.30</td>
+</tr>
+<tr>
+<td><strong>④以上の割合（賛成した人）</strong></td>
+<td style="text-align: right;"><strong>100%</strong></td>
+<td style="text-align: right;"><strong>70%</strong></td>
+</tr>
+<tr>
+<td><strong>⑤の割合（強く賛成した人）</strong></td>
+<td style="text-align: right;"><strong>0%</strong></td>
+<td style="text-align: right;"><strong>70%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>割合は数字の割り当てに左右されない（順番しか使っていないから）。
+だが<strong>今度は、どちらが上かが問いによって変わる。</strong></p>
+<ul>
+<li><strong>賛成した人が多いのはどちらか</strong> → A組（100% 対 70%）</li>
+<li><strong>強く賛成した人が多いのはどちらか</strong> → B組（70% 対 0%）</li>
+</ul>
+<p>これは矛盾ではない。<strong>A組は全員が④、B組は7割が⑤で3割が①という、形の違う分布</strong>だからである。
+平均はこの違いを1つの数字に潰してしまう。</p>
+<p><strong>つまり「何を明らかにしたいのか」を先に決めていないと、集計方法が選べない。</strong>
+賛成者の広がりを知りたいのか、賛成の強さを知りたいのか。
+これは今日の課題の1「調査の目的」に直接かかってくる。</p>
 <p>中央値ならこうはならない。中央の回答者は A組が④、B組が⑤であり、これは数字の割り当てを変えても<strong>同じカテゴリのまま</strong>である。順序尺度で中央値や順位相関が使えるのは、それらが「順番」しか見ていないからだ。</p>
 <div class="admonition note">
 <p class="admonition-title">では、現場でリッカート尺度を平均しているのはなぜか</p>
@@ -1642,6 +1696,44 @@
 <p>① Aだけ　② Bだけ　③ AとBの両方（この二つだけ）　④ A・B以外の発音を使った　⑤ この語を使わなかった　⑥ 覚えていない　⑦ 音声例の違いが分からない</p>
 <p>④は別の発音だけを使った場合も含む。複数の選択肢で迷う人がいないか、プリテストで確かめよう。</p>
 </div>
+<div class="admonition danger">
+<p class="admonition-title">🔴 この7択には、まだ穴がある（2026-12-22 追記）</p>
+<p>上の選択肢は<strong>排他的になっていない。</strong> 2つの型の問題がある。</p>
+<p><strong>(1) 同時に当てはまる人がいる。</strong> 「この語をそもそも使わなかった」人は⑤だが、
+その人が「音声例AとBの違いも分からない」なら⑦にも当てはまる。
+どちらを選ぶかが人によって変わるので、<strong>⑤と⑦の人数は意味を持たなくなる。</strong></p>
+<p><strong>(2) ④が2種類の人をまとめてしまう。</strong> 「Aも使ったが、それ以外の発音も使った」人と
+「A・B以外だけを使った」人は、調べたいことが違うのに同じ④に入る。</p>
+<p><strong>直し方は、1問に詰め込むのをやめて、分岐させることである。</strong></p>
+<ol>
+<li><strong>過去7日間に、この単語を使いましたか</strong>（はい／いいえ／覚えていない）
+   → 「いいえ」「覚えていない」はここで終了</li>
+<li>（使った人だけに）<strong>音声例AとBの違いが分かりますか</strong>（分かる／分からない）
+   → 「分からない」はここで終了</li>
+<li>（違いが分かる人だけに）<strong>どの発音をしましたか</strong>（A／B／それ以外。<strong>あてはまるものすべて</strong>）</li>
+</ol>
+<p>これが<strong>フィルター質問</strong>である（KISS原則のチェックリストにある
+「全員に当てはまる質問か」がこれにあたる）。段を分けたことで、
+「使わなかった人」「違いが分からない人」「複数の発音を使った人」が
+<strong>別々に数えられる</strong>ようになる。</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">🔴 さらに、同じ回答から2つの違う割合が出せる</p>
+<p>3でAを選んだ人を数えたとする。ここで2つの問いを区別してほしい。</p>
+<ul>
+<li><strong>Aを使った「人」の割合</strong>は何%か</li>
+<li>その語が<strong>Aで発音された「回数」</strong>の割合は何%か</li>
+</ul>
+<p><strong>この2つは一致しない。</strong> 1人が1週間に100回その語を使い、別の1人が1回しか使わなければ、
+人数で数えたときと回数で数えたときで結果が変わる。</p>
+<p>どちらが知りたいのかは、<strong>何を説明したいか</strong>で決まる。
+「この地域の話者のうち何割がAを使うか」なら人が単位、
+「この地域で聞こえてくる発音のうち何割がAか」なら回数が単位である。
+後者は<a href="../week09/">第9回で見た、発音が人から人へ伝わっていく話</a>に直結する。</p>
+<p><strong>これを「分析単位」と「操作化」の問題という。</strong>
+上のアンケートは<strong>人を単位にしか測っていない</strong>ので、回数の割合は推定できない。
+質問文の作り方が、そもそも<strong>何を推定できるか</strong>を決めてしまっている。</p>
+</div>
 <p>「方言を使う自覚」と「ある語をAで発音すること」は別々に調べられる。二つの答えが食い違ったら、<strong>質問が何を測っているか</strong>を振り返ろう。</p>
 <h3 id="kiss">KISS原則とチェックリスト<a class="headerlink" href="#kiss" title="Permanent link">&para;</a></h3>
 <p><strong>KISS＝Keep It Simple and Straightforward</strong>（シンプルに、明確に）</p>
@@ -1661,7 +1753,22 @@
 <li>平和運動や核兵器について聞いた直後 → 「核」という枠で考えやすくなる</li>
 </ul>
 <p>質問文は一字も変えていない。<strong>変えたのは順番だけ</strong>である。</p>
-<p><strong>アンカリング</strong>：最初に提示された数値が判断の基準になる。「年収200万円以上ですか」と聞くのと「年収800万円以上ですか」と聞くのとでは、申告される収入が変わる。</p>
+<p><strong>アンカリング</strong>：最初に提示された数値が、後の判断の基準になってしまう。</p>
+<div class="admonition warning">
+<p class="admonition-title">🔴 アンカリングは「別々の質問への答え」を比べても確かめられない（2026-12-22 訂正）</p>
+<p>ここには以前「『年収200万円以上ですか』と聞くのと『年収800万円以上ですか』と聞くのとでは、
+申告される収入が変わる」と書いていたが、<strong>この形では効果を検証できない。</strong>
+2つの群が答えているのは<strong>別々の質問</strong>なので、答えが違って当たり前だからである。</p>
+<p>効果を見るには、<strong>アンカーだけを変えて、あとは全員に同じ質問をする。</strong></p>
+<ol>
+<li>群Aには「この商品は <strong>3,000円</strong> より高いと思いますか／安いと思いますか」
+   群Bには「この商品は <strong>30,000円</strong> より高いと思いますか／安いと思いますか」</li>
+<li>そのうえで、<strong>両方の群に同じ質問</strong>をする ――「では、いくらだと思いますか（金額を記入）」</li>
+</ol>
+<p>2の答えの<strong>平均を2群で比べる。</strong> 群Bのほうが高い金額を答えるなら、
+それは商品が変わったからではなく、<strong>先に見た数字に引きずられた</strong>ということである。
+比べてよいのは、<strong>同じ質問への答え</strong>だけである。</p>
+</div>
 <p><strong>対処法</strong> … 重要な質問は序盤に置く／質問順序をランダマイズする／フィラー質問を挟んで前の質問の影響を薄める。</p>
 <h3 id="10">誤差はどこで入るのか ―― 第10回の続き<a class="headerlink" href="#10" title="Permanent link">&para;</a></h3>
 <p>第10回では、単純無作為抽出で母集団が十分大きいとき、標本比率の標準誤差を <span class="arithmatex">\(\sqrt{p(1-p)/n}\)</span> で近似した。調査には、この式では捉えられない誤差もある。</p>
@@ -1787,8 +1894,13 @@
 <p>正しい手続きはこうなる。</p>
 <ol>
 <li><strong>直さずに記録を残す</strong>（元の回答を保存する）</li>
-<li><strong>確認できるなら確認する</strong>（再接触、原票の照合）</li>
-<li>確認できないなら、<strong>どちらとも決めずに「不明」として扱い、その扱いを報告に書く</strong></li>
+<li><strong>そもそも矛盾なのかを疑う。</strong> 性別「男」・職業「主婦」は、<strong>どちらも有効な自己申告であり、
+   両立する。</strong> これは記入ミスではないので、<strong>そのまま残す。</strong>
+   「ありえない組み合わせ」の一覧は、作る前に根拠を問うこと</li>
+<li><strong>本当に値がおかしいときだけ確認する</strong>（年齢に 999、選択肢にない番号、など）。
+   再接触や原票の照合ができるならする</li>
+<li>確認できないなら、<strong>その項目だけ</strong>を「不明」として扱い、その扱いを報告に書く
+   （回答者ごと丸ごと捨てない）</li>
 </ol>
 <p>第2回で「史料に書かれていることと、それが事実であることは別に扱う」と言ったのと同じ構えである。
 <strong>勝手に埋めない。直したときは、直したと書く。</strong></p>
@@ -1872,7 +1984,9 @@
 <ol>
 <li><strong>調査の目的</strong>（2〜3行）：何を明らかにしたいか</li>
 <li><strong>対象者と実施方法</strong>：どのような人々を対象に、どの方法で実施するか</li>
-<li><strong>質問項目（5問）</strong>：フェイスシート（属性）1〜2問と本質問3〜4問を含めること。<strong>閉じた質問を少なくとも2問、リッカート尺度を少なくとも1問</strong>使用すること</li>
+<li><strong>質問項目（5問）</strong>：フェイスシート（属性）1〜2問と本質問3〜4問を含めること。<strong>閉じた質問を少なくとも2問、リッカート形式の質問を少なくとも1問</strong>使用すること
+   （①〜⑤のように段階で答えてもらう質問を1問入れれば足ります。
+   複数の質問をまとめて1つの尺度を作る「合成尺度」までは求めません）</li>
 <li><strong>自己評価</strong>（2〜3行）：自分の質問文の課題・改善余地。
    <strong>非標本誤差の発生源（①計画〜⑦公表）のうち、自分の設計でいちばん心配なのはどれか</strong>を挙げ、
    その理由を書くこと</li>
@@ -1965,7 +2079,7 @@
 <p>調査方法論の国際標準テキスト。標本誤差と非標本誤差をまとめて扱う<strong>総誤差（total survey error）</strong>の枠組みを示している。英語だが、各誤差の定義と対処が章立てで整理されているので、辞書的に引ける。</p>
 </blockquote>
 <hr />
-<p><strong>8. Fowler, F. J. Jr. (2014)</strong>
+<p><strong>10. Fowler, F. J. Jr. (2014)</strong>
 <em>Survey Research Methods</em> (5th ed.). Sage Publications.</p>
 <blockquote>
 <p>英語文献だが、質問設計・プリテスト・サンプリングについて国際標準的な知識が得られる。調査研究を本格的に進めたい学生には英語での参照を勧める。</p>
@@ -1975,10 +2089,17 @@
 <ul>
 <li><a href="https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch6/nse-endae/5214806-eng.htm">カナダ統計局「非標本誤差」</a>（英語）。偶然の誤差と系統的な偏りを区別し、無回答や測定、集計の段階で生じる問題を解説している。</li>
 </ul>
-<p><strong>内閣府消費者庁「消費者意識に関する基本調査」</strong>
-<a href="https://www.caa.go.jp/policies/policy/consumer_research/">https://www.caa.go.jp/policies/policy/consumer_research/</a></p>
+<p><strong>消費者庁「消費者意識基本調査」</strong>
+<a href="https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/">https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/</a></p>
 <blockquote>
 <p>授業内で取り上げた実際の調査票・調査結果報告書が公開されている。調査票のPDFをダウンロードして質問設計を分析する演習に活用できる。</p>
+<p><strong>令和7年度（令和7年11月10日〜26日実施）の概要</strong>：母集団は全国の満15歳以上の日本国籍を有する者、
+標本数10,000人、400地点（370市区町村）、<strong>層化2段無作為抽出法</strong>、
+郵送配布・郵送回収（<strong>WEB回答併用</strong>）、有効回収数5,473人（<strong>54.7%</strong>）。
+（出典：同サイト「Ⅰ 調査の概要」PDF。2026-12-22 に原典で確認）</p>
+<p>🔴 <strong>調査不能 4,527人（45.3%）の内訳まで公表されている</strong>のが、この調査のありがたいところ。
+未返送 4,225／宛所不明による返送 109／白票 28／代理回答・記入不備 13／期日外 27／その他（死亡等）125。
+<strong>無回答がどこで生まれるかを、実際の数字で見られる。</strong></p>
 </blockquote>
 <hr />
 <p><strong>総務省統計局「統計でみる日本」</strong>
