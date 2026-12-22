@@ -7,6 +7,7 @@
     - [事例　「方言を使いますか」で何が分かるか](#dialect)
     - [📝 課題を提出する（Moodle・第11回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990660)
     - 課題の本文は**このページの末尾**にあります
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/6b6644e6-8bb3-4ab7-a0c4-3641368c7e97)（この回の内容をAIに質問できます。7分59秒の解説動画もあります）
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003568)
 
 ---
