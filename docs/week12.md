@@ -14,6 +14,7 @@
     - [事例　方言のアクセントを誰から学んだのか](#dialect)
     - [📝 課題を提出する（Moodle・第12回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990661)
     - 課題の本文は**このページの末尾**にあります
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/ebab571a-959e-44f1-9431-50f86a7283eb)（この回の内容をAIに質問できます。8分34秒の解説動画もあります）
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003784)
 
 ---
