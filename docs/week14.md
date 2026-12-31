@@ -7,6 +7,7 @@
     - [事例　方言の発音と、仲間内の冗談](#dialect)
     - [📝 課題を提出する（Moodle・第14回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990663)
     - 課題の本文は**このページの末尾**にあります
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/c1d1bd51-d016-4101-a0da-78a286f669e7)（この回の内容をAIに質問できます。7分9秒の解説動画もあります）
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003787)
 
 ---

@@ -7,6 +7,7 @@
     - [事例　方言調査と「観察者のパラドックス」](#dialect)
     - [📝 課題を提出する（Moodle・第13回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990662)
     - 課題の本文は**このページの末尾**にあります
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/5d202d1e-1c8f-4da5-9196-345d3d03ad9d)（この回の内容をAIに質問できます。8分38秒の解説動画もあります）
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003785)
 
 ---
