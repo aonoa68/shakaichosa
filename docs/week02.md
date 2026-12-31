@@ -5,7 +5,7 @@
 !!! info "今日のリンク"
     - 📊 [スライドを開く](slides/02.html)
     - [事例　貧困地図と方言地図を見比べる](#dialect)
-    - [🎬 解説動画を見る（9分）](https://notebook.google.com/notebook/d16c8038-d186-4076-86ea-5a69bdff886f)
+    - [🎬 解説動画を見る（9分9秒）](https://notebook.google.com/notebook/d16c8038-d186-4076-86ea-5a69bdff886f)
     - [📝 課題を提出する（Moodle・第2回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990651)
     - 課題の本文は**このページの末尾**にあります
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003566)

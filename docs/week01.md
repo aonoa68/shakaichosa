@@ -5,7 +5,7 @@
 !!! info "今日のリンク"
     - 📊 [スライドを開く](slides/01.html)
     - [事例　東京のアクセントに似ているのは京都か大分か](#dialect)
-    - [🎬 解説動画を見る（8分）](https://notebook.google.com/notebook/836562e2-0ea1-4823-9879-a638f5da5f30)
+    - [🎬 解説動画を見る（8分0秒）](https://notebook.google.com/notebook/836562e2-0ea1-4823-9879-a638f5da5f30)
     - [📝 課題を提出する（Moodle・第1回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990650)
     - 課題の本文は**このページの末尾**にあります
     - [📄 スライドPDFをダウンロード（Moodle）](https://moodle.hokusei.ac.jp/mod/resource/view.php?id=1003775)
